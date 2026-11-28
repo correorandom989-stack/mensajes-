@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">MensajeYa</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Crear</string>
+    <string name="nav_templates">Plantillas</string>
+    <string name="nav_saved">Guardados</string>
+
+    <!-- Studio Header -->
+    <string name="studio_badge">Estudio de mensajes IA</string>
+    <string name="studio_hero_title">Mensajes perfectos para WhatsApp en segundos</string>
+    <string name="studio_hero_subtitle">Elige la situación, el tono y deja que la IA cree 3 opciones listas para enviar.</string>
+
+    <!-- Form Labels -->
+    <string name="section_category">¿Para qué ocasión?</string>
+    <string name="section_context">Tu idea o contexto</string>
+    <string name="label_received_message">Mensaje que recibiste (opcional)</string>
+    <string name="placeholder_received_message">Pega aquí el mensaje al que quieres responder…</string>
+    <string name="label_situation">¿Qué quieres decir?</string>
+    <string name="placeholder_situation">Ej. Avisar a mi jefe que llegaré 15 minutos tarde por tráfico…</string>
+    <string name="label_recipient">¿A quién va dirigido? (opcional)</string>
+    <string name="placeholder_recipient">Ej. Mi jefe, Laura, un cliente nuevo…</string>
+    <string name="section_starters">Ideas rápidas</string>
+    <string name="section_tone">Tono del mensaje</string>
+    <string name="section_options">Formato y detalles</string>
+    <string name="option_emojis">Emojis</string>
+    <string name="option_whatsapp_format">Negrita y cursiva (*)</string>
+    <string name="option_language_es">Español</string>
+    <string name="option_language_en">Inglés</string>
+
+    <!-- Actions -->
+    <string name="action_generate">Generar 3 opciones</string>
+    <string name="action_generating">Redactando opciones…</string>
+    <string name="action_regenerate">Generar otras</string>
+    <string name="action_send_whatsapp">WhatsApp</string>
+    <string name="action_copy">Copiar</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_saved">Guardado</string>
+    <string name="action_retry">Reintentar</string>
+    <string name="action_clear">Limpiar</string>
+    <string name="action_use_in_studio">Personalizar con IA</string>
+    <string name="action_delete">Eliminar</string>
+
+    <!-- Results & Feedback -->
+    <string name="section_results">Opciones listas para enviar</string>
+    <string name="msg_copied">Mensaje copiado al portapapeles</string>
+    <string name="msg_saved_toast">Guardado en tu colección</string>
+    <string name="msg_removed_toast">Eliminado de guardados</string>
+    <string name="msg_whatsapp_error">No se pudo abrir WhatsApp. Mensaje copiado para pegarlo.</string>
+    <string name="error_empty_prompt">Escribe brevemente qué quieres comunicar para generar el mensaje.</string>
+    <string name="error_title">No se pudo generar el mensaje</string>
+
+    <!-- Templates -->
+    <string name="templates_title">Plantillas rápidas</string>
+    <string name="templates_subtitle">Estructuras probadas listas para copiar o adaptar con IA.</string>
+    <string name="filter_all">Todas</string>
+
+    <!-- Saved -->
+    <string name="saved_title">Mensajes guardados</string>
+    <string name="saved_subtitle">Tu historial reciente y mensajes favoritos listos para reutilizar.</string>
+    <string name="saved_filter_all">Historial</string>
+    <string name="saved_filter_favorites">Favoritos</string>
+    <string name="saved_search_hint">Buscar en guardados…</string>
+    <string name="saved_empty_title">Aún no hay mensajes aquí</string>
+    <string name="saved_empty_subtitle">Genera mensajes en Crear y pulsa Guardar para tenerlos siempre a mano.</string>
+    <string name="saved_favorites_empty_title">Sin favoritos todavía</string>
+    <string name="saved_favorites_empty_subtitle">Marca con estrella tus mejores mensajes para encontrarlos al instante.</string>
+
+    <!-- Accessibility -->
+    <string name="cd_hero_banner">Ilustración decorativa de burbujas de chat</string>
+    <string name="cd_empty_illustration">Ilustración de mensajes vacíos</string>
+    <string name="cd_favorite_toggle">Alternar favorito</string>
+    <string name="cd_copy_message">Copiar mensaje</string>
+    <string name="cd_send_whatsapp">Enviar por WhatsApp</string>
+    <string name="cd_delete_message">Eliminar mensaje guardado</string>
+</resources>

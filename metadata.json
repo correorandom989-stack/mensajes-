@@ -1,0 +1,6 @@
+{
+  "name": "MensajeYa",
+  "description": "Generador de mensajes personalizados para WhatsApp según el tono, la situación y el destinatario.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
